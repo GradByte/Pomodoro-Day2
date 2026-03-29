@@ -1,0 +1,118 @@
+# ========================
+# Xcode
+# ========================
+
+# Build products
+build/
+DerivedData/
+*.o
+*.d
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Xcode user-specific files
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+
+# Xcode generated files
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+*.xcscmblueprint
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# Xcode Previews
+*.xcpreviewagent
+
+# ========================
+# Swift Package Manager
+# ========================
+
+.build/
+.swiftpm/
+*.resolved
+
+# ========================
+# CocoaPods
+# ========================
+
+Pods/
+Podfile.lock
+
+# ========================
+# Carthage
+# ========================
+
+Carthage/Build/
+Carthage/Checkouts/
+
+# ========================
+# Tuist
+# ========================
+
+graph.dot
+Derived/
+ProjectDescriptionHelpers/
+Manifests/
+
+# ========================
+# macOS
+# ========================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+__MACOSX/
+
+# ========================
+# Fastlane
+# ========================
+
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/
+
+# ========================
+# App Store / Distribution
+# ========================
+
+*.mobileprovision
+*.provisionprofile
+AuthKey_*.p8
+*.p12
+*.cer
+
+# ========================
+# Secrets & Config
+# ========================
+
+Secrets.swift
+Config.xcconfig
+*.env
+GoogleService-Info.plist
+
+# ========================
+# Editor
+# ========================
+
+.idea/
+*.swp
+*.swo
+*~

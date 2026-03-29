@@ -6,14 +6,85 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		AAFC38C62F727FEB00F4D09D /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AAFC38C52F727FEB00F4D09D /* WidgetKit.framework */; };
+		AAFC38C82F727FEB00F4D09D /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AAFC38C72F727FEB00F4D09D /* SwiftUI.framework */; };
+		AAFC38D92F727FED00F4D09D /* FocusTimerActivityExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AAFC38C32F727FEB00F4D09D /* FocusTimerActivityExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AAFC38D72F727FED00F4D09D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AAFC387B2F727B2C00F4D09D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AAFC38C22F727FEB00F4D09D;
+			remoteInfo = FocusTimerActivityExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		AAFC38DE2F727FED00F4D09D /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AAFC38D92F727FED00F4D09D /* FocusTimerActivityExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		AAFC38832F727B2C00F4D09D /* Pomodoro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Pomodoro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AAFC38C32F727FEB00F4D09D /* FocusTimerActivityExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FocusTimerActivityExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		AAFC38C52F727FEB00F4D09D /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		AAFC38C72F727FEB00F4D09D /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		AAFC38E72F72824E00F4D09D /* FocusTimerActivityExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FocusTimerActivityExtension.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		AAFC38BE2F727F8100F4D09D /* Exceptions for "Pomodoro" folder in "Pomodoro" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = AAFC38822F727B2C00F4D09D /* Pomodoro */;
+		};
+		AAFC38DD2F727FED00F4D09D /* Exceptions for "FocusTimerActivity" folder in "FocusTimerActivityExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = AAFC38C22F727FEB00F4D09D /* FocusTimerActivityExtension */;
+		};
+		AAFC38E42F72820300F4D09D /* Exceptions for "FocusTimerActivity" folder in "Pomodoro" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				FocusTimerAttributes.swift,
+				WidgetDataStore.swift,
+			);
+			target = AAFC38822F727B2C00F4D09D /* Pomodoro */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		AAFC38852F727B2C00F4D09D /* Pomodoro */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				AAFC38BE2F727F8100F4D09D /* Exceptions for "Pomodoro" folder in "Pomodoro" target */,
+			);
 			path = Pomodoro;
+			sourceTree = "<group>";
+		};
+		AAFC38C92F727FEB00F4D09D /* FocusTimerActivity */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				AAFC38E42F72820300F4D09D /* Exceptions for "FocusTimerActivity" folder in "Pomodoro" target */,
+				AAFC38DD2F727FED00F4D09D /* Exceptions for "FocusTimerActivity" folder in "FocusTimerActivityExtension" target */,
+			);
+			path = FocusTimerActivity;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,13 +97,25 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		AAFC38C02F727FEB00F4D09D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AAFC38C82F727FEB00F4D09D /* SwiftUI.framework in Frameworks */,
+				AAFC38C62F727FEB00F4D09D /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		AAFC387A2F727B2C00F4D09D = {
 			isa = PBXGroup;
 			children = (
+				AAFC38E72F72824E00F4D09D /* FocusTimerActivityExtension.entitlements */,
 				AAFC38852F727B2C00F4D09D /* Pomodoro */,
+				AAFC38C92F727FEB00F4D09D /* FocusTimerActivity */,
+				AAFC38C42F727FEB00F4D09D /* Frameworks */,
 				AAFC38842F727B2C00F4D09D /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +124,18 @@
 			isa = PBXGroup;
 			children = (
 				AAFC38832F727B2C00F4D09D /* Pomodoro.app */,
+				AAFC38C32F727FEB00F4D09D /* FocusTimerActivityExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		AAFC38C42F727FEB00F4D09D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				AAFC38C52F727FEB00F4D09D /* WidgetKit.framework */,
+				AAFC38C72F727FEB00F4D09D /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,10 +148,12 @@
 				AAFC387F2F727B2C00F4D09D /* Sources */,
 				AAFC38802F727B2C00F4D09D /* Frameworks */,
 				AAFC38812F727B2C00F4D09D /* Resources */,
+				AAFC38DE2F727FED00F4D09D /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				AAFC38D82F727FED00F4D09D /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				AAFC38852F727B2C00F4D09D /* Pomodoro */,
@@ -69,6 +164,28 @@
 			productName = Pomodoro;
 			productReference = AAFC38832F727B2C00F4D09D /* Pomodoro.app */;
 			productType = "com.apple.product-type.application";
+		};
+		AAFC38C22F727FEB00F4D09D /* FocusTimerActivityExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AAFC38DA2F727FED00F4D09D /* Build configuration list for PBXNativeTarget "FocusTimerActivityExtension" */;
+			buildPhases = (
+				AAFC38BF2F727FEB00F4D09D /* Sources */,
+				AAFC38C02F727FEB00F4D09D /* Frameworks */,
+				AAFC38C12F727FEB00F4D09D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				AAFC38C92F727FEB00F4D09D /* FocusTimerActivity */,
+			);
+			name = FocusTimerActivityExtension;
+			packageProductDependencies = (
+			);
+			productName = FocusTimerActivityExtension;
+			productReference = AAFC38C32F727FEB00F4D09D /* FocusTimerActivityExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +198,9 @@
 				LastUpgradeCheck = 2630;
 				TargetAttributes = {
 					AAFC38822F727B2C00F4D09D = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					AAFC38C22F727FEB00F4D09D = {
 						CreatedOnToolsVersion = 26.3;
 					};
 				};
@@ -100,12 +220,20 @@
 			projectRoot = "";
 			targets = (
 				AAFC38822F727B2C00F4D09D /* Pomodoro */,
+				AAFC38C22F727FEB00F4D09D /* FocusTimerActivityExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		AAFC38812F727B2C00F4D09D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAFC38C12F727FEB00F4D09D /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +250,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		AAFC38BF2F727FEB00F4D09D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AAFC38D82F727FED00F4D09D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AAFC38C22F727FEB00F4D09D /* FocusTimerActivityExtension */;
+			targetProxy = AAFC38D72F727FED00F4D09D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		AAFC388C2F727B2D00F4D09D /* Debug */ = {
@@ -251,16 +394,19 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Pomodoro/Pomodoro.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = CHME25P8TX;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Pomodoro/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -283,16 +429,19 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Pomodoro/Pomodoro.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = CHME25P8TX;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Pomodoro/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -303,6 +452,70 @@
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AAFC38DB2F727FED00F4D09D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = FocusTimerActivityExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CHME25P8TX;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FocusTimerActivity/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FocusTimerActivity;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = GradByte.Pomodoro.FocusTimerActivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AAFC38DC2F727FED00F4D09D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = FocusTimerActivityExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CHME25P8TX;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FocusTimerActivity/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FocusTimerActivity;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = GradByte.Pomodoro.FocusTimerActivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -327,6 +540,15 @@
 			buildConfigurations = (
 				AAFC388F2F727B2D00F4D09D /* Debug */,
 				AAFC38902F727B2D00F4D09D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AAFC38DA2F727FED00F4D09D /* Build configuration list for PBXNativeTarget "FocusTimerActivityExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAFC38DB2F727FED00F4D09D /* Debug */,
+				AAFC38DC2F727FED00F4D09D /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
